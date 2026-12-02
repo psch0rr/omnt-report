@@ -1,0 +1,10 @@
+# OMNT Report – InfluxDB access / Zugang zur InfluxDB
+# Copy to config.toml (not part of the Git repo) and enter your token.
+# Kopieren nach config.toml (nicht im Git-Repo) und Token eintragen.
+# Recommended: a dedicated token with read access to the bucket only.
+
+[influxdb]
+url = "http://localhost:8086"
+org = "my-org"
+bucket = "omnt"
+token = ""
